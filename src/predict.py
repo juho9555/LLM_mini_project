@@ -3,12 +3,12 @@ import pickle
 import numpy as np
 import gradio as gr
 
-with open("models/rf_model.pkl", "rb") as f:
+with open("../models/rf_model.pkl", "rb") as f:
     model = pickle.load(f)
 
 # LabelEncoder도 불러오기 (필요 시)
 import pickle
-with open("models/label_encoder.pkl", "rb") as f:
+with open("../models/label_encoder.pkl", "rb") as f:
     le = pickle.load(f)
 
 def predict_top3(symptom_vector):

@@ -21,7 +21,7 @@ def load_data(train_path="data/Training.csv", test_path="data/Testing.csv"):
     y_test_encoded = le.transform(y_test)
     
     # LabelEncoder 저장 (predict.py에서 사용)
-    with open("models/label_encoder.pkl", "wb") as f:
+    with open("../models/label_encoder.pkl", "wb") as f:
         pickle.dump(le, f)
     
     return X_train, X_test, y_train_encoded, y_test_encoded, le
